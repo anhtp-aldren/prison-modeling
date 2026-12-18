@@ -1,0 +1,144 @@
+{
+  "units": "pixels",
+  "insetOrder": [
+    "left",
+    "top",
+    "right",
+    "bottom"
+  ],
+  "sprites": {
+    "popup-frame.png": {
+      "size": [
+        12,
+        40
+      ],
+      "insets": [
+        2,
+        33,
+        2,
+        2
+      ],
+      "headerHeightPx": 33
+    },
+    "item-frame.png": {
+      "size": [
+        8,
+        8
+      ],
+      "insets": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "item-frame-selected.png": {
+      "size": [
+        8,
+        8
+      ],
+      "insets": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "button-normal.png": {
+      "size": [
+        20,
+        24
+      ],
+      "insets": [
+        6,
+        6,
+        6,
+        7
+      ]
+    },
+    "button-action.png": {
+      "size": [
+        20,
+        24
+      ],
+      "insets": [
+        6,
+        6,
+        6,
+        7
+      ]
+    },
+    "button-reject.png": {
+      "size": [
+        8,
+        8
+      ],
+      "insets": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "progress-track.png": {
+      "size": [
+        8,
+        8
+      ],
+      "insets": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "progress-fill.png": {
+      "size": [
+        6,
+        6
+      ],
+      "insets": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tintable": true
+    },
+    "checkbox-frame.png": {
+      "size": [
+        8,
+        8
+      ],
+      "insets": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "checkbox-check.png": {
+      "size": [
+        12,
+        12
+      ],
+      "insets": null,
+      "tintable": true
+    },
+    "modal-overlay.png": {
+      "size": [
+        1,
+        1
+      ],
+      "insets": null,
+      "stretch": "both"
+    },
+    "close-icon.png": {
+      "size": [
+        24,
+        24
+      ],
+      "insets": null
+    }
+  }
+}

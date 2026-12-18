@@ -1,0 +1,21 @@
+{
+  "source_concept": "building-perspective.png",
+  "front_width_m": 12.0,
+  "side_depth_m": 6.0,
+  "side_to_front_ratio": 0.5,
+  "height_m": 7.5,
+  "mesh_objects": 61,
+  "triangles": 2176,
+  "triangle_limit_exclusive": 5000,
+  "textures": [
+    "wall\\2d\\front.png",
+    "main-gate\\3d\\textures\\wall_trim_basecolor.png",
+    "main-gate\\3d\\textures\\door_basecolor.png",
+    "wall\\2d\\steel-512-v4.png"
+  ],
+  "outputs": [
+    "building-01-no-windows.blend",
+    "building-01-no-windows.glb",
+    "building-01-preview.png"
+  ]
+}
